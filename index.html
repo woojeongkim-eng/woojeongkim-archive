@@ -423,11 +423,11 @@ const TRANSPARENT_PX = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAA
 class Component extends DCLogic {
   state = {
     page: 'home',
-    projectUnlocked: true, // passcode intentionally open (job applications link here) — set to false only if the user asks to re-lock
+    projectUnlocked: false, // re-locked on 2026-10-21 at the user's request (was open for job applications)
     showProjectLock: false,
     passcodeInput: '',
     passcodeError: false,
-    careerUnlocked: true, // passcode intentionally open (job applications link here) — set to false only if the user asks to re-lock
+    careerUnlocked: false, // re-locked on 2026-10-21 at the user's request (was open for job applications)
     showCareerLock: false,
     pendingCareerId: null,
     careerPasscodeInput: '',
